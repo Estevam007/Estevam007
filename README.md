@@ -27,6 +27,9 @@ Projeto colaborativo desenvolvido com um colega de estágio.
 Minha contribuição está na organização e gestão de ideias,
 no planejamento e na estruturação do projeto.
 
+### 🏫 AlunoTec
+Sistema de gestão escolar voltado à organização de alunos, turmas, frequência e indicadores educacionais. Projeto desenvolvido em colaboração, com foco na otimização dos processos escolares
+
 ---
 
 ## 🎯 Áreas de Interesse
