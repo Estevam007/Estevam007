@@ -23,12 +23,13 @@ e tecnologia.
 Desenvolvido em equipe para a olimpíada Desafio dos Dados.
 
 ### 🔐 EduSec
-Projeto colaborativo desenvolvido com um colega de estágio.
+Projeto colaborativo desenvolvido em equipe para o Hackthon Teen Teck Kids.
 Minha contribuição está na organização e gestão de ideias,
 no planejamento e na estruturação do projeto.
 
 ### 🏫 AlunoTec
-Sistema de gestão escolar voltado à organização de alunos, turmas, frequência e indicadores educacionais. Projeto desenvolvido em colaboração, com foco na otimização dos processos escolares
+Sistema de gestão escolar voltado à organização de alunos, turmas, frequência e indicadores educacionais. 
+Projeto desenvolvido em colaboração, com foco na otimização dos processos escolares. Desenvolvido com um parceiro de estágio.
 
 ---
 
